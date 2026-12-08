@@ -1,4 +1,4 @@
-﻿# Log Purple Team Loop (Final)
+# Log Purple Team Loop (Final)
 
 **Kelompok:** Kelompok 9 — Kelas B  
 **Proyek:** Smart Soil Monitoring System untuk Tanaman Kopi  

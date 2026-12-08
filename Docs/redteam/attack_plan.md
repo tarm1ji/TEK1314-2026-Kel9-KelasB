@@ -140,9 +140,3 @@ curl -i -X POST http://192.168.9.70:5000/api/telemetry \
 
 ---
 
-## Catatan Opsec untuk Red Team
-
-1. **Jangan menuliskan token asli di dokumen publik.** Nilai `X-API-Key` diambil dari `.env` pada target dan tidak dicantumkan pada berkas mana pun di repository ini.
-2. **Matikan `fail2ban` sebelum pengujian Hydra**, lalu hidupkan kembali. Tanpa itu, IP penyerang diblokir setelah tiga percobaan.
-3. **Simpan bukti sebelum mitigasi diterapkan.** Setelah `app.py` aktif, payload baseline tidak dapat direproduksi tanpa memulihkan snapshot.
-4. **Selalu jalankan ulangan dengan data sah.** Ini membedakan "serangan digagalkan" dari "layanan dimatikan".
